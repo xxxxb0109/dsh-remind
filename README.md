@@ -31,6 +31,16 @@
 
 需要 Windows 10/11、DSH 桌面版和 Node.js 22 或更高版本，可用 DSH 自带的运行时，无需 `npm install`。
 
+### 让 AI 帮你安装（推荐）
+
+把下面这句话直接发给 DSH、Codex 或其他能操作本机终端的 AI 助手：
+
+```text
+请帮我安装 DSH 提醒插件：从 https://github.com/xxxxb0109/dsh-remind/releases 下载最新标记为 Beta 的安装 ZIP，解压到一个我能长期保留的独立目录（升级时请保留旧目录、另建新目录），先运行 node install.mjs --dry-run 把安装计划发我核对；等我确认且完全退出 DSH 后，再运行 node install.mjs 完成安装。不要索要或代填我的任何密码、App 专用密码或钉钉连接地址。
+```
+
+### 手动安装
+
 1. 在本仓库的 Releases 中下载标记为 Beta 的安装 ZIP。先启动一次 DSH，再完全退出，包括托盘进程。
 2. 解压到长期保留的独立目录，在 `package.json` 同级目录双击 `install.cmd`。安装后请保留该目录。
 3. 重启 DSH，打开「设置 → DSH 提醒」，选好日历，测试连接后点「保存」。要创建日程，请开启「允许新增提醒」。

@@ -13,6 +13,21 @@
 - **可关闭新增**：关闭「允许新增提醒」并保存后停止写入新日程，已建 iCloud 事件仍可管理。
 - **本机运行、零第三方依赖**：插件在本机运行，按所选渠道连接钉钉或 iCloud，日志不自动上传；iCloud 专用密码默认明文，可启用 Windows 用户保护。
 
+## 界面预览
+
+<table>
+  <tr>
+    <th align="center">侧栏 · 未来 7 天预览</th>
+    <th align="center">钉钉个人日历设置</th>
+    <th align="center">iCloud 日历设置</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/preview-week.png" alt="DSH 提醒侧栏中的钉钉日历七天预览" width="220"></td>
+    <td align="center"><img src="docs/screenshots/settings-dingtalk.png" alt="个人日历连接步骤、用户名和专用密码输入框" width="260"></td>
+    <td align="center"><img src="docs/screenshots/settings-icloud.png" alt="iCloud 日历设置，包括专用密码和提醒提前量" width="260"></td>
+  </tr>
+</table>
+
 ## 选哪个日历？
 
 | | 钉钉日历 | iCloud 日历 |

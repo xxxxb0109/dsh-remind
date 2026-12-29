@@ -1,0 +1,14 @@
+﻿node_modules/
+*.zip
+*.log
+*.log.*
+*.bak*
+.env*
+*.key
+*.pem
+*.ics
+config.json
+caldav-cache.json
+diag.json
+alarms.json
+skips.json

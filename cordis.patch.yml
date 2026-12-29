@@ -1,0 +1,17 @@
+# ============================================================================
+# dsh-icloud-remind —— 插件自带的挂载声明（bundle patch）
+# ============================================================================
+# 这是"标准 DSH 插件"的样子：包自己声明要往 profile 的配置树里插什么。
+# 装上之后，profile 只要在 `dsh.profile.bundles` 里列出本包名即生效，
+# 不用再手改 profile 自己的 cordis.patch.yml。
+#
+# 组成顺序（profile 的 cordis.yml 里也是这么写的）：
+#   每个 bundle 的 patch（按 dsh.profile.bundles 顺序）
+#   → profile 自己的 cordis.patch.yml
+#   → --patch overlay
+# ============================================================================
+
+- insert:
+    - id: icloud-remind
+      name: dsh-icloud-remind
+      config: {}

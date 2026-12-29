@@ -1,0 +1,83 @@
+{
+  "name": "dsh-icloud-remind",
+  "version": "0.2.4-beta",
+  "description": "DSH 提醒，按用户选择写入 iCloud 或钉钉日历。安卓推荐钉钉，无需安装额外客户端插件。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "icloud",
+    "dingtalk",
+    "android",
+    "caldav",
+    "reminder",
+    "calendar",
+    "iphone"
+  ],
+  "license": "MIT",
+  "author": "white_sheep",
+  "homepage": "https://github.com/xxxxb0109/dsh-remind#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xxxxb0109/dsh-remind.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xxxxb0109/dsh-remind/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "skill",
+    "cordis.patch.yml",
+    "install.mjs",
+    "install.cmd",
+    "uninstall.cmd",
+    "scripts",
+    "test",
+    "内测说明.md",
+    "反馈模板.md",
+    "介绍.html",
+    "selfcheck.mjs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs"
+  ],
+  "scripts": {
+    "prepack": "node scripts/check-public.mjs",
+    "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/caldav.mjs && node --check lib/config.mjs && node --check lib/dpapi.mjs && node --check lib/channel.mjs && node --check lib/lifetime.mjs && node --check lib/ding-calendar.mjs && node --check lib/ding-dav.mjs && node --check lib/ding-http.mjs && node --check lib/ding-schema.mjs && node --check lib/agenda.mjs && node --check lib/server.mjs && node --check install.mjs && node --check selfcheck.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "test:live": "node selfcheck.mjs plugin",
+    "setup": "node install.mjs",
+    "uninstall": "node install.mjs --uninstall"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

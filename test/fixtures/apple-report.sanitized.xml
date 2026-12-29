@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<d:multistatus xmlns:d="DAV:" xmlns:c="urn:ietf:params:xml:ns:caldav">
+  <d:response>
+    <d:href>/ACCOUNT/calendars/CALENDAR/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:resourcetype><d:collection/><c:calendar/></d:resourcetype>
+        <d:getetag>"synthetic-collection"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/ACCOUNT/calendars/CALENDAR/probe-text.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>&quot;synthetic-text&quot;</d:getetag>
+        <c:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DeepSeek Harness//iCloud Remind//CN
+BEGIN:VEVENT
+UID:probe-text
+DTSTAMP:20990101T000000Z
+DTSTART:20990102T100000Z
+DTEND:20990102T101500Z
+SUMMARY:【契约探针】逗号\,分号\;反斜杠\\标题
+LOCATION:甲\,乙\;丙\\丁 &amp; &lt;虚构地点&gt;
+DESCRIPTION:合成文本\n第二行
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:合成提醒
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
+</c:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <response xmlns="DAV:">
+    <href>/ACCOUNT/calendars/CALENDAR/probe-fold.ics</href>
+    <propstat>
+      <prop>
+        <calendar-data xmlns="urn:ietf:params:xml:ns:caldav">BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DeepSeek Harness//iCloud Remind//CN
+BEGIN:VEVENT
+UID:probe-fold
+DTSTAMP:20990101T000001Z
+SUMMARY:【契约探针】🎉长标题第一段
+ 第二段中文继续折行
+ 第三段\,带逗号
+DTSTART:20990103T110000Z
+DTEND:20990103T111500Z
+END:VEVENT
+END:VCALENDAR
+</calendar-data>
+        <getetag>"synthetic-fold"</getetag>
+      </prop>
+      <status>HTTP/1.1 200 OK</status>
+    </propstat>
+  </response>
+  <d:response>
+    <d:href>/ACCOUNT/calendars/CALENDAR/probe-dates.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"synthetic-dates"</d:getetag>
+        <c:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DeepSeek Harness//iCloud Remind//CN
+BEGIN:VEVENT
+UID:probe-dates
+DTSTAMP:20990101T000002Z
+DTSTART:20991228T020000Z
+DTEND:20991228T021500Z
+SUMMARY:【契约探针】跨年工作日
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;COUNT=8
+EXDATE:20991231T020000Z
+EXDATE:21000101T020000Z
+RDATE:21000102T020000Z
+END:VEVENT
+END:VCALENDAR
+</c:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/ACCOUNT/calendars/CALENDAR/probe-seconds.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <c:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DeepSeek Harness//iCloud Remind//CN
+BEGIN:VEVENT
+UID:probe-seconds
+DTSTAMP:20990101T000003Z
+DTSTART:20990104T010045Z
+DTEND:20990104T011545Z
+SUMMARY:【契约探针】秒级时间
+RRULE:FREQ=DAILY;COUNT=3
+EXDATE:20990105T010045Z
+END:VEVENT
+END:VCALENDAR
+</c:calendar-data>
+        <d:getetag>"synthetic-seconds"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
